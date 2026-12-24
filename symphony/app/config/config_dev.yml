@@ -56,15 +56,18 @@ assetic:
 swiftmailer:
     transport:          "smtp"
     host:               "127.0.0.1"
-    port:               587
+    port: 1025
     username:           ~
     password:           ~
-    auth_mode:          "login"
-    encryption:         "tls"
-    auth_mode:          "login"
+    auth_mode: ~
+    encryption: ~
+    auth_mode: ~
     delivery_address:   ~
 
 parameters:
     committee.name:   ~
     committee.prefix: ~
     committee.email:  ~
+
+twig:
+    strict_variables: false
