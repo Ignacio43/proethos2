@@ -1,0 +1,15 @@
+.git
+docker
+doc
+symphony/vendor
+symphony/bin
+symphony/app/bootstrap.php.cache
+symphony/app/cache
+symphony/app/logs
+symphony/app/sessions
+symphony/app/config/parameters.yml
+symphony/web/bundles
+symphony/uploads/*
+!symphony/uploads/.htaccess
+symphony/composer.lock
+**/.env

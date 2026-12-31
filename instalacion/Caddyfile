@@ -1,0 +1,8 @@
+{
+	default_sni {$DIRECCION}
+}
+
+{$DIRECCION} {
+	{$CERTIFICADO}
+	reverse_proxy app:80
+}
